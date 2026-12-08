@@ -45,3 +45,4 @@ Write the price in **both** places (`--price` and the `₹` text). Use `veg` or 
 | Contributor | Contributions |
 | --- | --- |
 | [Rishu Raj (@xocrisk)](https://github.com/xocrisk) | CSS styling (`css/style.css`), Block 32 page (`block-32.html`), and Block 34 page (`block-34.html`) |
+| [Garvit Chaudhary (@garvitxdev)](https://github.com/garvitxdev) | Html: Boys Hostel (`boys-hostel.html`), Html : Main Gate (`main-gate.html`), and Html: Girls Hostel (`girls-hostel.html`) |
